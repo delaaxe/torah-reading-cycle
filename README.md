@@ -5,6 +5,8 @@ The weekly Torah portions for 5787 (October 2026 – October 2027, Diaspora sche
 - [`Torah_Reading_Cycle_5787.md`](Torah_Reading_Cycle_5787.md): the source text (schedule and commentary)
 - [`build_pdf.py`](build_pdf.py): typesets it as an A5 PDF (cover, linked schedule, bookmarks, running heads)
 
+**Download the PDF:** [Torah_Reading_Cycle_5787.pdf](https://github.com/delaaxe/torah-reading-cycle/releases/latest/download/Torah_Reading_Cycle_5787.pdf) (rebuilt automatically on every change to the source or the script).
+
 ## Building the PDF
 
 Requires Python 3.10+ and [pandoc](https://pandoc.org/installing.html).

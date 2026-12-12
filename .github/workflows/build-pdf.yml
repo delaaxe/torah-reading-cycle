@@ -1,0 +1,56 @@
+name: Build PDF
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '*.md'
+      - 'build_pdf.py'
+      - 'requirements.txt'
+      - '.github/workflows/build-pdf.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-pdf
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Install pandoc
+        run: sudo apt-get update && sudo apt-get install -y pandoc
+
+      - name: Install Python dependencies and Chromium
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Build PDF
+        run: python build_pdf.py Torah_Reading_Cycle_5787.md Torah_Reading_Cycle_5787.pdf
+
+      - name: Upload as workflow artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Torah_Reading_Cycle_5787
+          path: Torah_Reading_Cycle_5787.pdf
+
+      - name: Publish to the "latest" release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete latest --cleanup-tag --yes || true
+          gh release create latest Torah_Reading_Cycle_5787.pdf \
+            --title "Latest PDF" \
+            --notes "Built from ${GITHUB_SHA::7}." \
+            --target "$GITHUB_SHA"
