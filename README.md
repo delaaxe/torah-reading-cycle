@@ -29,5 +29,6 @@ Fonts (EB Garamond, Cormorant Garamond) are downloaded from jsDelivr on the firs
 
 - `# Commentary` separates the front matter (intro and schedule table) from the commentary.
 - `## Book` headings group the entries; each entry is `### N · Portion — Reference`, followed by an italic date line and a `**Names (NOG):**` line.
+- A `**KJV relevance: High|Medium|Low.**` paragraph after the Names line is set under it; a fourth schedule column `KJV` carries the same level.
 - A paragraph starting with `**Science and archaeology.**` is set as a boxed note.
 - Schedule rows whose portion name matches an entry are linked to it; other rows (festivals) are set in italics.
