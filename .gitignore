@@ -1,0 +1,4 @@
+.fonts/
+*.pdf
+__pycache__/
+.venv/
