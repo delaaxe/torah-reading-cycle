@@ -48,7 +48,7 @@ INK, ACC, MUTE, RULE = '#1d1b19', '#7d2a1e', '#6f6a63', '#cfc6b8'
 
 # ---------------------------------------------------------------- fonts
 
-FONTSOURCE = 'https://cdn.jsdelivr.net/npm/@fontsource/{pkg}@5/files/{name}.woff2'
+FONTSOURCE = 'https://cdn.jsdelivr.net/npm/@fontsource/{pkg}@5.3.0/files/{name}.woff2'
 FAMILIES = {'EBG': 'eb-garamond', 'CG': 'cormorant-garamond'}
 LATIN = ('U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,'
          'U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD')
@@ -199,7 +199,7 @@ sup {{ font-size: 0.65em; vertical-align: 0.5em; line-height: 0; }}
 .cover {{ page: cover; height: 210mm; width: 148mm; box-sizing: border-box; padding: 38mm 20mm 22mm;
          display: flex; flex-direction: column; align-items: center; text-align: center; break-after: page; }}
 .cover .kicker {{ font-family: 'CG'; font-weight: 500; letter-spacing: 0.32em; text-transform: uppercase; font-size: 8.5pt; color: {MUTE}; }}
-.cover h1 {{ font-family: 'CG'; font-weight: 500; font-size: 33pt; line-height: 1.02; margin: 9mm 0 2mm; }}
+.cover h1 {{ font-family: 'CG'; font-weight: 500; font-size: 33pt; line-height: 1.02; margin: 9mm 0 2mm; letter-spacing: 0.01em; }}
 .cover .year {{ font-family: 'CG'; font-size: 46pt; color: {ACC}; line-height: 1; margin-top: 1mm; font-variant-numeric: lining-nums; }}
 .cover .dates {{ font-style: italic; font-size: 11pt; margin-top: 4mm; }}
 .cover svg {{ margin: 13mm 0 11mm; }}
