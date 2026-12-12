@@ -258,7 +258,7 @@ def cover_html():
 
 def render(html_path, pdf_path):
     with sync_playwright() as p:
-        browser = p.chromium.launch()
+        browser = p.chromium.launch(channel='chromium')  # full Chromium, not headless-shell: layout differs
         page = browser.new_page()
         page.goto(html_path.as_uri())
         page.wait_for_load_state('networkidle')
