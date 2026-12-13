@@ -146,6 +146,9 @@ def to_html(md_text):
                 p['class'] = 'science'
             elif label.startswith('Key to Golden Dawn'):
                 p['class'] = 'key'
+            elif label.startswith('KJV relevance'):
+                level = label.split(':', 1)[1].strip(' .').lower()
+                p['class'] = ['kjv', f'kjv-{level}']
 
     # link schedule rows to their commentary
     byname = {name: eid for _, name, _, eid in entries}
@@ -165,6 +168,8 @@ def to_html(md_text):
                 cell.append(a)
             else:
                 tr['class'] = 'festival'
+            if len(tds) > 3 and norm(tds[3].get_text()):
+                tds[3]['class'] = 'lvl lvl-' + norm(tds[3].get_text()).lower()
         for cell in table.find_all(['td', 'th']):
             cell.attrs.pop('style', None)
         if table.colgroup:
@@ -217,6 +222,9 @@ thead th {{ font-family: 'CG'; font-weight: 600; text-transform: uppercase; lett
 td {{ padding: 2.4pt 4pt 2.4pt 0; border-bottom: 0.35pt solid {RULE}; vertical-align: top; }}
 td:first-child {{ white-space: nowrap; color: {MUTE}; }}
 td:nth-child(2) a {{ color: {ACC}; }}
+td.lvl {{ font-family: 'CG'; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; font-size: 7.2pt; color: {MUTE}; padding-top: 3pt; }}
+td.lvl-high {{ color: {ACC}; }}
+td.lvl-low {{ color: #aaa298; }}
 tr.festival td {{ color: {MUTE}; font-style: italic; }}
 tr {{ break-inside: avoid; }}
 
@@ -237,6 +245,9 @@ p.dateline em {{ font-style: normal; font-family: 'CG'; font-weight: 600; letter
 p.names {{ font-size: 8.8pt; line-height: 1.35; text-align: left; border-top: 0.5pt solid {RULE}; border-bottom: 0.5pt solid {RULE};
           padding: 1.6mm 0; margin: 0 0 4mm; font-variant-numeric: lining-nums; }}
 p.names strong {{ font-family: 'CG'; font-weight: 600; text-transform: uppercase; letter-spacing: 0.12em; font-size: 7.4pt; color: {ACC}; margin-right: 1mm; }}
+p.kjv {{ font-size: 8.8pt; line-height: 1.35; text-align: left; border-bottom: 0.5pt solid {RULE}; padding: 0 0 1.6mm; margin: -2.4mm 0 4mm; }}
+p.kjv strong:first-child {{ font-family: 'CG'; font-weight: 600; text-transform: uppercase; letter-spacing: 0.12em; font-size: 7.4pt; color: {MUTE}; margin-right: 1mm; }}
+p.kjv-high strong:first-child {{ color: {ACC}; }}
 p.science {{ font-size: 9pt; line-height: 1.38; background: #f4efe6; padding: 2.6mm 3.2mm; margin: 1.2em 0 0.9em; }}
 p.science strong {{ display: block; font-family: 'CG'; font-weight: 600; text-transform: uppercase; letter-spacing: 0.14em; font-size: 7.4pt; color: {ACC}; margin-bottom: 1mm; }}
 hr {{ display: none; }}

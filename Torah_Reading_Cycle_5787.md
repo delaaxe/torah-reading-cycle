@@ -4,6 +4,8 @@ Reading two versions side by side:
 
 **NOG** (Names of God Bible, modern): restores the Hebrew divine names the KJV levels to LORD and God (*Yahweh*, *Elohim*, *El Shadday*, *Adonay*, *Ehyeh*...), which matters for Kabbalah because the work is done on the names themselves, and which name is spoken in which verse is the first datum.
 
+Read the NOG first. The **KJV** column and the *KJV relevance* line in each entry say how much a second reading in the KJV adds after it: **High**, the NOG drops terms the Golden Dawn and the esoteric tradition build on (cherubim, the veil, the mercy seat, the names of the forbidden arts) and the KJV should be read; **Medium**, the NOG is enough except for the verses listed; **Low**, the differences are style, and sometimes the NOG is closer to the Hebrew. Throughout, the NOG renders “covenant” as “promise,” “atonement” as “make peace,” and the pillar of cloud as a “column of smoke.”
+
 Example from Genesis:
 - KJV: “And the Spirit of God moved upon the face of the waters.”
 - NOG: “The Ruach Elohim was hovering over the water.”
@@ -12,63 +14,63 @@ References use **English (KJV/NOG) versification**; where it differs from the He
 
 Schedule:
 
-| Date            | Portion                            | Reading                      |
-| --------------- | ---------------------------------- | ---------------------------- |
-| Sat 10 Oct 2026 | Bereshit                           | Gen 1:1–6:8                  |
-| Sat 17 Oct 2026 | Noach                              | Gen 6:9–11:32                |
-| Sat 24 Oct 2026 | Lech Lecha                         | Gen 12:1–17:27               |
-| Sat 31 Oct 2026 | Vayera                             | Gen 18:1–22:24               |
-| Sat 7 Nov 2026  | Chayei Sarah                       | Gen 23:1–25:18               |
-| Sat 14 Nov 2026 | Toldot                             | Gen 25:19–28:9               |
-| Sat 21 Nov 2026 | Vayetze                            | Gen 28:10–32:2 [Heb 32:3]    |
-| Sat 28 Nov 2026 | Vayishlach                         | Gen 32:3 [Heb 32:4]–36:43    |
-| Sat 5 Dec 2026  | Vayeshev                           | Gen 37:1–40:23               |
-| Sat 12 Dec 2026 | Miketz                             | Gen 41:1–44:17               |
-| Sat 19 Dec 2026 | Vayigash                           | Gen 44:18–47:27              |
-| Sat 26 Dec 2026 | Vayechi                            | Gen 47:28–50:26              |
-| Sat 2 Jan 2027  | Shemot                             | Exod 1:1–6:1                 |
-| Sat 9 Jan 2027  | Va'era                             | Exod 6:2–9:35                |
-| Sat 16 Jan 2027 | Bo                                 | Exod 10:1–13:16              |
-| Sat 23 Jan 2027 | Beshalach                          | Exod 13:17–17:16             |
-| Sat 30 Jan 2027 | Yitro                              | Exod 18:1–20:26 [Heb 20:23]  |
-| Sat 6 Feb 2027  | Mishpatim                          | Exod 21:1–24:18              |
-| Sat 13 Feb 2027 | Terumah                            | Exod 25:1–27:19              |
-| Sat 20 Feb 2027 | Tetzaveh                           | Exod 27:20–30:10             |
-| Sat 27 Feb 2027 | Ki Tisa                            | Exod 30:11–34:35             |
-| Sat 6 Mar 2027  | Vayakhel                           | Exod 35:1–38:20              |
-| Sat 13 Mar 2027 | Pekudei                            | Exod 38:21–40:38             |
-| Sat 20 Mar 2027 | Vayikra                            | Lev 1:1–6:7 [Heb 5:26]       |
-| Sat 27 Mar 2027 | Tzav                               | Lev 6:8 [Heb 6:1]–8:36       |
-| Sat 3 Apr 2027  | Shemini                            | Lev 9:1–11:47                |
-| Sat 10 Apr 2027 | Tazria                             | Lev 12:1–13:59               |
-| Sat 17 Apr 2027 | Metzora                            | Lev 14:1–15:33               |
-| Sat 24 Apr 2027 | *Passover* — no portion            | —                            |
-| Sat 1 May 2027  | Acharei Mot                        | Lev 16:1–18:30               |
-| Sat 8 May 2027  | Kedoshim                           | Lev 19:1–20:27               |
-| Sat 15 May 2027 | Emor                               | Lev 21:1–24:23               |
-| Sat 22 May 2027 | Behar                              | Lev 25:1–26:2                |
-| Sat 29 May 2027 | Bechukotai                         | Lev 26:3–27:34               |
-| Sat 5 Jun 2027  | Bamidbar                           | Num 1:1–4:20                 |
-| Sat 12 Jun 2027 | *Shavuot (2nd day)* — no portion   | —                            |
-| Sat 19 Jun 2027 | Nasso                              | Num 4:21–7:89                |
-| Sat 26 Jun 2027 | Beha'alotcha                       | Num 8:1–12:16                |
-| Sat 3 Jul 2027  | Shelach                            | Num 13:1–15:41               |
-| Sat 10 Jul 2027 | Korach                             | Num 16:1–18:32               |
-| Sat 17 Jul 2027 | Chukat–Balak                       | Num 19:1–25:9                |
-| Sat 24 Jul 2027 | Pinchas                            | Num 25:10–29:40 [Heb 30:1]   |
-| Sat 31 Jul 2027 | Matot–Masei                        | Num 30:1 [Heb 30:2]–36:13    |
-| Sat 7 Aug 2027  | Devarim                            | Deut 1:1–3:22                |
-| Sat 14 Aug 2027 | Va'etchanan                        | Deut 3:23–7:11               |
-| Sat 21 Aug 2027 | Eikev                              | Deut 7:12–11:25              |
-| Sat 28 Aug 2027 | Re'eh                              | Deut 11:26–16:17             |
-| Sat 4 Sep 2027  | Shoftim                            | Deut 16:18–21:9              |
-| Sat 11 Sep 2027 | Ki Teitzei                         | Deut 21:10–25:19             |
-| Sat 18 Sep 2027 | Ki Tavo                            | Deut 26:1–29:9 [Heb 29:8]    |
-| Sat 25 Sep 2027 | Nitzavim–Vayelech                  | Deut 29:10 [Heb 29:9]–31:30  |
-| Sat 2 Oct 2027  | *Rosh Hashanah* — no portion       | —                            |
-| Sat 9 Oct 2027  | Ha'azinu                           | Deut 32:1–52                 |
-| Sat 16 Oct 2027 | *Sukkot* — no weekly portion       | —                            |
-| Sun 24 Oct 2027 | *Simchat Torah* — Vezot HaBerakhah | Deut 33:1–34:12; Gen 1:1–2:3 |
+| Date            | Portion                            | Reading                      | KJV    |
+| --------------- | ---------------------------------- | ---------------------------- | ------ |
+| Sat 10 Oct 2026 | Bereshit                           | Gen 1:1–6:8                  | High   |
+| Sat 17 Oct 2026 | Noach                              | Gen 6:9–11:32                | Low    |
+| Sat 24 Oct 2026 | Lech Lecha                         | Gen 12:1–17:27               | Low    |
+| Sat 31 Oct 2026 | Vayera                             | Gen 18:1–22:24               | Low    |
+| Sat 7 Nov 2026  | Chayei Sarah                       | Gen 23:1–25:18               | Low    |
+| Sat 14 Nov 2026 | Toldot                             | Gen 25:19–28:9               | Low    |
+| Sat 21 Nov 2026 | Vayetze                            | Gen 28:10–32:2 [Heb 32:3]    | Medium |
+| Sat 28 Nov 2026 | Vayishlach                         | Gen 32:3 [Heb 32:4]–36:43    | Low    |
+| Sat 5 Dec 2026  | Vayeshev                           | Gen 37:1–40:23               | Medium |
+| Sat 12 Dec 2026 | Miketz                             | Gen 41:1–44:17               | Low    |
+| Sat 19 Dec 2026 | Vayigash                           | Gen 44:18–47:27              | Low    |
+| Sat 26 Dec 2026 | Vayechi                            | Gen 47:28–50:26              | Medium |
+| Sat 2 Jan 2027  | Shemot                             | Exod 1:1–6:1                 | Low    |
+| Sat 9 Jan 2027  | Va'era                             | Exod 6:2–9:35                | Low    |
+| Sat 16 Jan 2027 | Bo                                 | Exod 10:1–13:16              | Medium |
+| Sat 23 Jan 2027 | Beshalach                          | Exod 13:17–17:16             | Medium |
+| Sat 30 Jan 2027 | Yitro                              | Exod 18:1–20:26 [Heb 20:23]  | Medium |
+| Sat 6 Feb 2027  | Mishpatim                          | Exod 21:1–24:18              | Medium |
+| Sat 13 Feb 2027 | Terumah                            | Exod 25:1–27:19              | High   |
+| Sat 20 Feb 2027 | Tetzaveh                           | Exod 27:20–30:10             | High   |
+| Sat 27 Feb 2027 | Ki Tisa                            | Exod 30:11–34:35             | High   |
+| Sat 6 Mar 2027  | Vayakhel                           | Exod 35:1–38:20              | Medium |
+| Sat 13 Mar 2027 | Pekudei                            | Exod 38:21–40:38             | Medium |
+| Sat 20 Mar 2027 | Vayikra                            | Lev 1:1–6:7 [Heb 5:26]       | Medium |
+| Sat 27 Mar 2027 | Tzav                               | Lev 6:8 [Heb 6:1]–8:36       | Low    |
+| Sat 3 Apr 2027  | Shemini                            | Lev 9:1–11:47                | Medium |
+| Sat 10 Apr 2027 | Tazria                             | Lev 12:1–13:59               | Low    |
+| Sat 17 Apr 2027 | Metzora                            | Lev 14:1–15:33               | Low    |
+| Sat 24 Apr 2027 | *Passover* — no portion            | —                            |        |
+| Sat 1 May 2027  | Acharei Mot                        | Lev 16:1–18:30               | Medium |
+| Sat 8 May 2027  | Kedoshim                           | Lev 19:1–20:27               | High   |
+| Sat 15 May 2027 | Emor                               | Lev 21:1–24:23               | Medium |
+| Sat 22 May 2027 | Behar                              | Lev 25:1–26:2                | Low    |
+| Sat 29 May 2027 | Bechukotai                         | Lev 26:3–27:34               | Medium |
+| Sat 5 Jun 2027  | Bamidbar                           | Num 1:1–4:20                 | Low    |
+| Sat 12 Jun 2027 | *Shavuot (2nd day)* — no portion   | —                            |        |
+| Sat 19 Jun 2027 | Nasso                              | Num 4:21–7:89                | High   |
+| Sat 26 Jun 2027 | Beha'alotcha                       | Num 8:1–12:16                | Medium |
+| Sat 3 Jul 2027  | Shelach                            | Num 13:1–15:41               | Low    |
+| Sat 10 Jul 2027 | Korach                             | Num 16:1–18:32               | Low    |
+| Sat 17 Jul 2027 | Chukat–Balak                       | Num 19:1–25:9                | High   |
+| Sat 24 Jul 2027 | Pinchas                            | Num 25:10–29:40 [Heb 30:1]   | Low    |
+| Sat 31 Jul 2027 | Matot–Masei                        | Num 30:1 [Heb 30:2]–36:13    | Medium |
+| Sat 7 Aug 2027  | Devarim                            | Deut 1:1–3:22                | Low    |
+| Sat 14 Aug 2027 | Va'etchanan                        | Deut 3:23–7:11               | Medium |
+| Sat 21 Aug 2027 | Eikev                              | Deut 7:12–11:25              | Medium |
+| Sat 28 Aug 2027 | Re'eh                              | Deut 11:26–16:17             | Low    |
+| Sat 4 Sep 2027  | Shoftim                            | Deut 16:18–21:9              | High   |
+| Sat 11 Sep 2027 | Ki Teitzei                         | Deut 21:10–25:19             | Low    |
+| Sat 18 Sep 2027 | Ki Tavo                            | Deut 26:1–29:9 [Heb 29:8]    | Low    |
+| Sat 25 Sep 2027 | Nitzavim–Vayelech                  | Deut 29:10 [Heb 29:9]–31:30  | Low    |
+| Sat 2 Oct 2027  | *Rosh Hashanah* — no portion       | —                            |        |
+| Sat 9 Oct 2027  | Ha'azinu                           | Deut 32:1–52                 | Medium |
+| Sat 16 Oct 2027 | *Sukkot* — no weekly portion       | —                            |        |
+| Sun 24 Oct 2027 | *Simchat Torah* — Vezot HaBerakhah | Deut 33:1–34:12; Gen 1:1–2:3 | Medium |
 
 # Commentary
 
@@ -82,6 +84,8 @@ References follow KJV/NOG numbering. Quotations are KJV; NOG renderings are desc
 *Sat 10 Oct 2026*
 
 **Names (NOG):** Elohim 46 · Yahweh Elohim 21 · Yahweh 17 · Ruach Elohim 1
+
+**KJV relevance: High.** 1:6–8 “firmament” (NOG “horizon”); 2:7 “living soul” (“living being”); 3:1 “subtil” serpent (“clever snake”); 3:24 “Cherubims” (“angels”). The Order quotes Genesis 1–3 in the KJV. The NOG is better at 6:4 (“Nephilim” for “giants”).
 
 Two creation accounts under two names. Chapter 1 is entirely *Elohim*; from 2:4 the compound *Yahweh Elohim* takes over, which is the Golden Dawn's name for Binah, the Great Mother (*Aima*). Read that way, the seven days are the emanation seen from above, and the garden story is the same event seen from the Mother's side, where the human being is formed and loses the garden. Fabre d'Olivet (*La Langue hébraïque restituée*) renders *Elohim* "LUI-les-Dieux", keeping the plural, and reads the six days as six modes of manifestation rather than calendar days; his Adam is universal humanity, his Nahash an inner "ardeur cupide", not a reptile. The Torah opens with Beth, not Aleph: the Zohar's tale of the letters competing to begin creation ends with Beth chosen because it is *berakhah*, blessing, while Aleph is kept as the silent source behind the text. Beth is the Magician's letter; the first word is already a house with a magician in it.
 
@@ -100,6 +104,8 @@ Three things the paragraphs above pass over. First, the count the Sefer Yetzirah
 
 **Names (NOG):** Elohim 17 · Yahweh 14
 
+**KJV relevance: Low.** Only 6:16, where the KJV “window” (*tzohar*, the glowing stone of the midrash) becomes an “opening.”
+
 The ark is a *tevah*, and the only other tevah in the Bible is the basket of Moses (Exod 2:3). KJV keeps the link ("ark of bulrushes"); NOG's "basket" loses it. *Tevah* also means "word" in later Hebrew, which the Baal Shem Tov used: "come thou into the ark" (7:1) is "enter the word." The Zohar makes Noah the type of Yesod, the righteous one who is "the foundation of the world" (Prov 10:25), and the ark the Shekhinah that shelters him; the three decks (6:16) are the three worlds below Atziluth. The KJV's "window" in 6:16 is *tzohar*, a word the rabbis read as a luminous stone: Noah hung a glowing gem in the ark to tell day from night (Gen. Rabbah 31:11). That is the lamp in the vessel, the Kerux's light in the dark hall.
 
 Guénon's essay "L'Arche et l'Arc-en-ciel" (*Symboles de la science sacrée*) is the one to read this week: the ark is the lower half-circle that carries the seeds of the next cycle across the dissolution, the rainbow the upper half; together they make the full circle, and the ark's cargo corresponds to the *vara* Yima builds in the Vendidad to survive the winter. The Mesopotamian versions (Ziusudra, Atrahasis, Utnapishtim in Gilgamesh XI with his dove, swallow and raven), Manu's fish, and Deucalion's chest are the same seed-vessel. Noah's raven that "went forth to and fro" and dove that returns with the olive leaf are the alchemical raven and dove, *nigredo* and *albedo*, in their natural order.
@@ -116,6 +122,8 @@ The Order's own teaching on the bow is more exact than the path of Samekh alone:
 *Sat 24 Oct 2026*
 
 **Names (NOG):** Yahweh 29 · Elohim 10 · El Elyon 3 · Adonay Yahweh 2 · Yahweh El Elyon 1 · El Roi 1 · El Shadday 1
+
+**KJV relevance: Low.** The NOG is the better text here (El Elyon, El Roi, El Shadday). Minor: 15:17 “smoking furnace… burning lamp” (“oven… torch”).
 
 The densest cluster of new names in the Torah, and each one a station. *El Elyon* is Melchizedek's (14:18–22). *Adonay Yahweh* appears for the first time in Abram's mouth (15:2, 8), the Name of Malkuth joined to the Tetragrammaton. *El Roi*, "the God who sees me," is Hagar's, given at a well (16:13). *El Shadday* opens the covenant of circumcision (17:1): in the Order *Shaddai El Chai* is the name of Yesod, the sphere of the generative organ, which is exactly where the covenant is cut. *Shaddai* is also 314, the number of Metatron. And Abraham himself is Chesed, whose name is *El*; the pillar of Mercy begins here.
 
@@ -136,6 +144,8 @@ Two omissions. The Sefer Yetzirah, the Order's foundation text for the letters, 
 
 **Names (NOG):** Yahweh 26 · Elohim 25 · Adonay 1 · El Olam 1 · Yahweh Yireh 1
 
+**KJV relevance: Low.** Style only; the NOG’s “tamarisk” at 21:33 is more exact than the KJV’s “grove.”
+
 Three men at the tent door in the heat of the day (18:1–2), whom the Talmud names Michael, Gabriel and Raphael, each with one errand (Bava Metzia 86b), and whom Rublev painted as the Trinity. Abraham's hospitality is Chesed in action, and the whole portion is built on hospitality tested: Abraham passes, Sodom fails. Ovid's Baucis and Philemon (*Met.* VIII) is the same tale with the same ending, gods incognito, one household that feeds them, the town drowned, and the command not to look back. Lot's wife who looks back becomes a pillar of salt (19:26): Salt, the fixed principle of the three alchemical essentials, the body that cannot move once it has turned toward what is dissolving. Orpheus loses Eurydice the same way. Abraham's bargaining from fifty down to ten (18:23–32) gives the number of the minyan, and the Zohar's ten as the least assembly through which the Shekhinah can act.
 
 "Abraham planted a grove in Beersheba, and called there on the name of the LORD, the everlasting God" (21:33). The grove is an *eshel*, a tamarisk (so NOG), and the name is *El Olam*: a sacred tree planted for a god of time, the kind of shrine Deuteronomy will later forbid. Hagar and the boy at the well are given by an angel a promise as large as Isaac's; Ishmael's bow (21:20) is the other Sagittarius.
@@ -151,6 +161,8 @@ Masonic tradition sets the lodge on this mountain. The ground floor of the lodge
 
 **Names (NOG):** Yahweh 18 · Elohim 5 · Yahweh Elohim 3
 
+**KJV relevance: Low.** Style only.
+
 "The life of Sarah" opens with her death, and the number of her years is written strangely: "an hundred and seven and twenty years" (23:1). Rashi reads the three numbers as three ages held together; 127 is also 2⁷ − 1, the number of ways of combining seven things, the planets' complete set of conjunctions, and the number of Ahasuerus' provinces. Machpelah, "the double cave," is bought for 400 shekels, the value of Tav, the last letter, the cross of the World. The Zohar makes the cave the burial place of Adam and Eve and the gate of the earthly Eden; Guénon's "La Montagne et la Caverne" gives the general rule that when the mountain (the exterior centre) is lost, the cave (the interior one) remains. Hebron means "joining"; Abraham is "the friend" (*chaver*) of God.
 
 Eliezer's journey is a divination story. He takes ten camels (24:10) to Aram Naharaim (so NOG; KJV "Mesopotamia"), the land between two rivers. Gimel, the camel, is the High Priestess, the path that crosses the Abyss from Kether to Tiphareth: the bride is carried down on it. At the well the servant proposes a sign and asks God to confirm it (24:12–14), the first recorded request for an omen in the Torah, and it is granted. Wells in the Zohar are Binah; the maiden who draws for the camels as well as the man is the Understanding that gives beyond what is asked. The gifts are a half-shekel nose-ring and two bracelets of ten shekels (24:22), which Rashi reads as the two tablets with the ten words, put on the bride before the wedding.
@@ -163,6 +175,8 @@ Rebekah covers herself with the veil when she sees Isaac (24:65). Isaac comes "f
 *Sat 14 Nov 2026*
 
 **Names (NOG):** Yahweh 14 · Elohim 4 · El Shadday 1
+
+**KJV relevance: Low.** Style only; 27:35 “subtilty” and 27:28 “dew of heaven” survive in substance.
 
 Twins who "struggled together within her" (25:22), like Acrisius and Proetus in Apollodorus, who fought in the womb and divided the Argolid. Esau comes out "red, all over like an hairy garment" (25:25), and is named Edom, "Red," a second time over the red pottage (25:30). Red and hairy is Set, the red god of Egypt, Typhon; and Edom is the land whose kings, in the Zohar, "reigned before there reigned any king over Israel" and died, the worlds of unbalanced force (see Vayishlach). Jacob holds the heel: the supplanter, the trickster, Hermes in the cradle. Philo makes Esau the passions and Jacob the *askētēs*, the practiser, and Rebekah's oracle "the elder shall serve the younger" (25:23) the whole pattern of Genesis, in which the second-born is chosen every time.
 
@@ -178,6 +192,8 @@ El Shaddai is invoked once (28:3), as Jacob is sent to Padan-aram to find a wife
 *Sat 21 Nov 2026*
 
 **Names (NOG):** Elohim 31 · Yahweh 13 · El 1
+
+**KJV relevance: Medium.** 28:12 “ladder” (NOG “stairway”), the Masonic and Mithraic image; 28:18, 22 “pillar” (“marker”), the anointed baetyl. The NOG is better at 30:37 (“almond,” where the KJV has “hazel”).
 
 "A ladder set up on the earth, and the top of it reached to heaven: and behold the angels of God ascending and descending on it" (28:12). *Sullam*, ladder, is 130 by gematria, the same as *Sinai*; the ladder is the mountain. It is the Tree of Life in the Order's teaching and on every Masonic tracing board. Origen (*Contra Celsum* VI.22) records the Mithraic version: a ladder of seven gates in seven metals, lead for Saturn, tin for Venus, bronze for Jupiter, iron for Mercury, an alloy for Mars, silver for the Moon, gold for the Sun. Jacob's stone pillow becomes a pillar (*matzevah*) anointed with oil (28:18): Guénon, "L'Omphalos et les bétyles" (*Le Roi du Monde* IX), derives the very word *baetyl* from Beth-El and reads the anointed stone as the omphalos, the fixed point where the ladder lands. The Stone of Scone was said to be this stone; the Order's Zelator stands on it.
 
@@ -196,6 +212,8 @@ The Egyptian ladder should stand beside the Mithraic one. The Pyramid Texts rais
 
 **Names (NOG):** Elohim 18 · El 3 · Yahweh 1 · El Shadday 1
 
+**KJV relevance: Low.** 35:14, 20 “pillar” again becomes “marker”; otherwise style.
+
 "Jacob was left alone; and there wrestled a man with him until the breaking of the day" (32:24). The rabbis name the man Samael, the guardian angel of Esau (Gen. Rabbah 77:3); he touches the hollow of the thigh, the sciatic sinew that Israel still does not eat, refuses to give his name, and must leave at dawn to sing (Chullin 91b). The opponent who withholds his name while conferring a new one is the initiator: Jacob is renamed Israel, glossed in NOG "He Struggles With God," and names the place Peniel, "Face of God." Greek parallels are Heracles wrestling the river-god Achelous at a ford, Peleus holding Thetis through her transformations, Menelaus pinning Proteus until dawn. When Jacob then meets Esau he says "I have seen thy face, as though I had seen the face of God" (33:10): the brother's face and the angel's are the same face.
 
 At Shechem Jacob collects "all the strange gods which were in their hand, and all their earrings" and buries them "under the oak which was by Shechem" (35:4): the teraphim go into the ground at the foot of a sacred tree, and Deborah's oak of weeping follows. El Shaddai returns at Bethel (35:11), and Rachel dies bearing Ben-oni, "son of my sorrow," whom Jacob renames Benjamin, "son of the right hand," the pillar of Mercy.
@@ -211,6 +229,8 @@ Count further than the kings. The chapter closes with eleven dukes of Edom (36:4
 
 **Names (NOG):** Yahweh 13 · Elohim 2
 
+**KJV relevance: Medium.** One verse, 37:3: the KJV “coat of many colours” carries the symbolic reading; the NOG’s “special robe with long sleeves” is closer to the Hebrew.
+
 Joseph is Yesod in the Zohar: *ha-tzaddik*, the righteous one, the foundation, and his refusal of Potiphar's wife is the guarded Yesod, the sexual restraint on which the whole Tree stands. His second dream is a zodiac: "the sun and the moon and the eleven stars made obeisance to me" (37:9); eleven brothers and the dreamer make twelve. His coat is *ketonet passim*, which the Septuagint and KJV made "a coat of many colours" and NOG makes "a special robe with long sleeves"; the same garment is worn by Tamar the princess in 2 Samuel 13. Take the KJV reading and it is the rainbow coat of the paths, the robe of the one who moves between the sephiroth; take the Hebrew and it is a garment of rank. The brothers dip it in goat's blood (37:31): Jacob, who deceived his father with goat skins, is deceived with a goat's blood, measure for measure.
 
 The pit is "empty, there was no water in it" (37:24), which the Talmud reads as "no water, but snakes and scorpions" (Shabbat 22a), the dry pit of the shells. He is sold for twenty pieces of silver to Ishmaelites carrying "spicery and balm and myrrh" (37:25), embalming goods, on their way to Egypt. Joseph's descent is the Osiris pattern: the beloved son cast into a pit, sold, imprisoned, and raised over Egypt, and the Egyptian tale that most resembles chapter 39 is the *Tale of Two Brothers* (Papyrus d'Orbiney), where Bata is falsely accused by his brother's wife after refusing her, then dies and is restored; Bellerophon and Hippolytus are the Greek versions. Joseph leaves his garment in her hand (39:12), the second garment stripped from him; the body-coat comes off twice before the throne.
@@ -223,6 +243,8 @@ Chapter 38, Judah and Tamar, interrupts the story on purpose. Tamar takes as ple
 *Sat 12 Dec 2026, last day of Chanukah*
 
 **Names (NOG):** Elohim 12 · Ruach Elohim 1 · El Shadday 1
+
+**KJV relevance: Low.** 44:5 is clear in both (“divineth” / “uses for telling the future”).
 
 Miketz falls in Chanukah almost every year; this year Vayeshev opens the festival and Miketz closes it, so the whole week of lights lies between Joseph's pit and his throne. Pharaoh dreams by the Nile of seven cows and seven ears (41:1–7): the cow is Hathor, and the seven Hathors are the Egyptian fates who pronounce a child's destiny; the *Famine Stela* on Sehel Island preserves an Egyptian tradition of a seven-year famine ended by Imhotep's counsel to Djoser, and Imhotep, vizier, sage and later god of healing, is the closest Egyptian figure to Joseph. Pharaoh calls him "a man in whom the Spirit of God is" (41:38, NOG *Ruach Elohim*) and names him Zaphnath-paaneah, an Egyptian name the rabbis gloss "revealer of hidden things." He marries Asenath, "she who belongs to Neith," daughter of Potiphera, "the gift of Ra," priest of On: On is Heliopolis, the city of Atum-Ra, the Benben stone and the Bennu bird, the cosmogony Rundle Clark opens with. The Hebrew Joseph is married into the solar priesthood at thirty, the age at which Levites begin service and Jesus his ministry.
 
@@ -239,6 +261,8 @@ Pharaoh's investiture of Joseph (41:42), signet ring, fine linen, gold collar an
 
 **Names (NOG):** Elohim 7 · El 1
 
+**KJV relevance: Low.** Style only.
+
 "Then Judah came near unto him" (44:18). The Zohar on Vayigash reads the approach of Judah, whose sceptre makes him Malkuth, to Joseph, who is Yesod, as the union of the two lowest sephiroth, the Bride drawing near to the Foundation; the drawing-near (*vayigash*) is also the word for prayer, and Judah's speech is the longest in Genesis. Joseph's revelation, "I am Joseph; doth my father yet live?" (45:3), is the recognition scene, Odysseus among the suitors, and his reading of the whole story, "it was not you that sent me hither, but God" (45:8), is the providence that the initiate learns to read backwards from the top of the ladder. "He hath made me a father to Pharaoh": the vizier's Egyptian title was in fact "father of the god."
 
 Jacob's descent is the soul's. God speaks to him at Beersheba: "fear not to go down into Egypt... I will go down with thee" (46:3–4). Egypt is *Mitzrayim*, "the narrows"; Philo makes it the body, and the kabbalists the constricted state from which the whole Exodus is the escape. "All the souls of the house of Jacob, which came into Egypt, were threescore and ten" (46:27): seventy, the number of the nations of Genesis 10, the elders of Numbers 11, the faces of Torah, the princes of the nations, the years of exile. The count of names is sixty-nine, and the midrash supplies the seventieth as Jochebed, born between the walls at the gate, or as the Shekhinah herself who went down with them.
@@ -251,6 +275,8 @@ Joseph settles them in Goshen because "every shepherd is an abomination unto the
 *Sat 26 Dec 2026*
 
 **Names (NOG):** Elohim 11 · El Shadday 1 · Yahweh 1 · El 1 · Shadday 1
+
+**KJV relevance: Medium.** The zodiac of chapter 49: 49:4 “Unstable as water” (Reuben–Aquarius; NOG “out of control like a flood”), 49:24 “the stone of Israel” (“Rock”). Read Jacob’s blessings in both.
 
 The only portion written "closed" in the scroll, with no space before it: Rashi says because the eyes and hearts of Israel were closed by the exile that began at Jacob's death. Jacob lived seventeen years in Egypt, as Joseph had lived seventeen in Canaan. He blesses Joseph's sons with crossed hands, "guiding his hands wittingly" (48:14), the right on the younger: the crossed arms are the sign of Osiris Risen, the X of the L.V.X. signs, the posture of the Egyptian mummy, and the reversal of elder and younger is Genesis's law applied one last time. Ephraim and Manasseh, Taurus and Gemini, enter the zodiac here.
 
@@ -269,6 +295,8 @@ The Craft takes its strongest grip from this chapter. The Master Mason is raised
 
 **Names (NOG):** Yahweh 31 · Elohim 30 · Yahweh Elohim 5 · Ehyeh 3 · Adonay 2
 
+**KJV relevance: Low.** The NOG’s “Ehyeh Who Ehyeh” (3:14) is the Kabbalistic form; the KJV “I AM THAT I AM” only matters as the English esoteric literature quotes it.
+
 A child in a *tevah* of bulrushes, "daubed... with slime and with pitch" (2:3), the second ark. The birth legend of Sargon of Akkad has the same reed basket sealed with bitumen and set on the river; Perseus, Romulus and Karna are floated the same way. "Moses" is explained in Hebrew as "drawn out," but *mes* is Egyptian for "born of," the ending of Thutmose and Ramesses; the name is a royal Egyptian fragment with the god's name missing. Philo's *Life of Moses* has him educated by Egyptian, Chaldean and Greek masters, and Acts 7:22 makes him "learned in all the wisdom of the Egyptians"; this is the Moses that Hall's Egyptian chapters assume, the initiate of the temples who becomes their rival. Artapanus, a Jewish writer of the second century BCE, went further and made him the teacher of Orpheus and the founder of the Egyptian cults. Jethro, priest of Midian, is a Kenite, of the line of Cain, and the theory that the Name itself came into Israel through the Midianites rests on him.
 
 The bush (3:2): *seneh*, the thorn, from which Sinai is named; the fire in it "was not consumed." The Zohar reads the flame in the thorn as the Shekhinah in the lowest place, Geburah's fire tempered so that it illuminates without destroying. Moses is told to remove his shoes (3:5); the profane shoe comes off at every threshold, and the Order's candidate goes in without his. Then the Name. KJV: "I AM THAT I AM... I AM hath sent me unto you." NOG: "Ehyeh Who Ehyeh... Ehyeh has sent me," three times, as the count shows. *Eheieh* is the Order's divine name for Kether, vibrated in the West in the Pentagram ritual. Its number is 21; the whole phrase *Ehyeh Asher Ehyeh* is 543. Verse 15 adds that this is "my name for ever," where *le-olam* is written defectively as *le-alem*, "to be concealed": the Talmud takes it as the instruction to hide the pronunciation (Kiddushin 71a), which is the whole history of the ineffable Name in one missing letter.
@@ -284,6 +312,8 @@ The Royal Arch is built on chapters 3 and 4. The companion learns that the Name 
 
 **Names (NOG):** Yahweh 69 · Elohim 10 · Yahweh Elohim 4 · El Shadday 1
 
+**KJV relevance: Low.** The NOG wins at 6:3 (El Shadday, Yahweh). Minor: 8:19 “finger of God” becomes “hand.”
+
 "I appeared unto Abraham, unto Isaac, and unto Jacob, by the name of God Almighty, but by my name JEHOVAH was I not known to them" (6:3). One of the KJV's four printed Jehovahs; NOG has *El Shadday* and *Yahweh*. The verse is the Order's doctrine of the names in a sentence: the patriarchs knew Shaddai, the name of Yesod, the covenant of generation; Moses receives the Tetragrammaton, the name that runs the length of the Tree. The four verbs of 6:6–7, "I will bring you out... rid you... redeem you... take you," are the four cups of the Seder and the four letters. The count is telling: sixty-nine Yahwehs, the portion of the Name.
 
 Moses is eighty, Aaron eighty-three (7:7). The rod cast before Pharaoh becomes a *tannin* (7:10), a sea-monster or crocodile rather than the *nachash* of chapter 4, Sobek's animal in Sobek's country. "The magicians of Egypt, they also did in like manner with their enchantments" (7:11), *be-lahateihem*, their secret arts, and Aaron's rod swallows theirs. Paul names them Jannes and Jambres (2 Tim 3:8); Pliny knew the names too. Pasqually's *Traité* treats the magicians' works as real operations of the demonic intellect, not tricks, and the distinction between Moses' operation and theirs as the whole difference between theurgy and sorcery. The Golden Dawn, which dressed its officers as Egyptian gods, stands on the magicians' side of the room and has to explain itself.
@@ -298,6 +328,8 @@ The magicians are *chartummim*, from Egyptian *hery-tep*, "chief lector priest",
 *Sat 16 Jan 2027*
 
 **Names (NOG):** Yahweh 59 · Elohim 6 · Yahweh Elohim 1
+
+**KJV relevance: Medium.** 13:9, 16: the KJV keeps the tefillin literal (“a sign upon thine hand… between thine eyes”); the NOG turns them into a simile (“like a mark”). 12:2 “beginning of months” is dropped.
 
 Locusts on an east wind, then "darkness which may be felt" (10:21), three days of it, while "all the children of Israel had light in their dwellings": the plague on Ra himself, the sun-god of the kingdom, and in the Zohar a darkness sent up from Gehinnom, the Qliphoth made palpable. The last plague takes the firstborn, and in a solar monarchy the firstborn is the heir of the god.
 
@@ -316,6 +348,8 @@ What the paragraphs above call the Ram is in Egypt a god. Amun of Thebes and Khn
 
 **Names (NOG):** Yahweh 64 · Elohim 9 · Yah 2 · El 1 · Adonay 1 · Yahweh Ropheka 1 · Yahweh Nissi 1
 
+**KJV relevance: Medium.** 13:21–22, 14:19–20 “pillar of a cloud… pillar of fire” (NOG “column of smoke”), the two pillars of the Neophyte hall; 15:3 “man of war” (“warrior”). The NOG is better for the names (Yah, Yahweh Ropheka, Yahweh Nissi).
+
 The two pillars appear: "by day in a pillar of a cloud... and by night in a pillar of fire" (13:21), and 14:19–20 moves the cloud between the two camps, dark on one side and light on the other. That is the Neophyte hall's black and white pillars with the candidate between them.
 
 Verses 14:19, 20 and 21 each contain exactly seventy-two Hebrew letters. Read the first forward, the second backward, the third forward, and take one letter from each in turn, and you have the seventy-two three-letter names, the Shem ha-Mephorash. The Order assigns the seventy-two angels formed from them (each name plus *-el* or *-iah*) to the thirty-six decans by day and night, and through the decans to the pip cards Two to Ten of each suit, so that every minor arcanum you draw carries two names cut from these three verses. Seventy-two is also the number of Set's conspirators against Osiris in Plutarch, of the Septuagint's translators, and of the years in one degree of precession. NOG calls the angel of 14:19 "the Messenger of Elohim."
@@ -332,6 +366,8 @@ Older Masonic lectures say it directly: the two great pillars at the porch of th
 *Sat 30 Jan 2027*
 
 **Names (NOG):** Yahweh 32 · Elohim 24 · El Kanna 1
+
+**KJV relevance: Medium.** 19:16 the NOG says “second day” where the Hebrew and KJV have the third; 20:4 “graven image, or any likeness”; 20:21 “thick darkness” (“dark cloud”), the apophatic verse.
 
 The revelation at Sinai is preceded by the advice of a foreign priest: Jethro of Midian tells Moses to appoint "rulers of thousands, and rulers of hundreds, rulers of fifties, and rulers of tens" (18:21), the hierarchy of a working order, and the Torah accepts a priest of another people as the architect of its courts. The Druze still hold Jethro as their chief prophet.
 
@@ -350,6 +386,8 @@ The Hermetic counter-text to the second commandment is the *Asclepius* (23–24,
 
 **Names (NOG):** Yahweh 17 · Elohim 12 · Adonay 1
 
+**KJV relevance: Medium.** 23:21 “my name is in him” (NOG “acting on my authority”), the Metatron verse; 24:10 “the body of heaven in his clearness.”
+
 The judgments. The Hebrew slave who chooses to stay is brought "unto the judges" (21:6, Hebrew *ha-elohim*) and his ear bored to the door-post with an awl: Daleth again, and the man who loves his master fixed to the door. "Eye for eye, tooth for tooth" (21:24) is Hammurabi's §196 in Hebrew, which the rabbis read as compensation. "Thou shalt not suffer a witch to live" (22:18), *mekhashefah*, the verse behind the witch trials; the Septuagint's *pharmakous* made it poisoners. "Thou shalt not seethe a kid in his mother's milk" (23:19) is the seed of the whole separation of meat and milk; Maimonides guessed a pagan rite behind it.
 
 "Behold, I send an Angel before thee... Beware of him, and obey his voice, provoke him not; for he will not pardon your transgressions: for my name is in him" (23:20–21). The Talmud identifies the angel in whom the Name dwells as Metatron, "whose name is like his Master's" (Sanhedrin 38b), Metatron being 314 like Shaddai; the Order sets Metatron at Kether with Sandalphon at Malkuth, the two ends of the Tree. NOG renders "my name is in him" as "he is acting on my authority," and the hook the mystics hung a whole angelology on is gone from the paraphrase.
@@ -367,6 +405,8 @@ The lodge's black and white "Mosaic pavement" was explained by eighteenth-centur
 
 **Names (NOG):** Yahweh 1
 
+**KJV relevance: High.** 25:17–22 “mercy seat” and “cherubims” (NOG “throne of mercy,” “angels”); 26:31–33 the “vail” (“canopy”), the Paroketh of the Order’s Tree; 25:9 “pattern” (“plans”); 25:31 the candlestick’s knops and flowers.
+
 The Name occurs once, in the first verse; the rest is spoken in the first person by the one who wants a house. "Let them make me a sanctuary; that I may dwell among them" (25:8), *be-tokham*, "in them," which the Hasidic reading takes literally. The Tabernacle is the cosmos and the body at once. Josephus (*Ant.* III.7.7) is the oldest witness: the court is the earth and sea, the Holy Place the visible world, the Holy of Holies heaven; the seven lamps are the planets, the twelve loaves the zodiac, and the four colours of the curtains the four elements, linen for earth, purple for the sea, blue for air, scarlet for fire. Philo says the same. The Golden Dawn's Zelator grade, whose sphere is Malkuth, is furnished as the Holy Place, and its lecture explains the Altar of Incense, the Table of Shewbread with its twelve loaves for the signs, and the Seven-branched Candlestick for the planets; the veil of 26:31–33 is named in Hebrew, *Paroketh*, and becomes the veil on the Order's Tree between Tiphareth and the lower sephiroth, through which the Portal grade passes. Everything is made "after the pattern" (*tavnit*, 25:9, 40) shown on the mountain: the Platonic paradigm, which Hebrews 8:5 quotes, and in the Order's terms the archetype in Yetzirah before its body in Assiah.
 
 The Ark: acacia (*shittim*, the Craft's sprig of immortality) overlaid with gold "within and without" (25:11), the sage whose inside matches his outside (Yoma 72b). On the mercy seat two cherubim of beaten gold face each other with wings meeting, and "there I will meet with thee, and I will commune with thee from above the mercy seat, from between the two cherubims" (25:22): the oracle speaks from the gap between two figures, which the Talmud makes male and female (Yoma 54a). Compare here: NOG has "angels" again. The nearest Egyptian objects are the winged Isis and Nephthys guarding Tutankhamun's shrines, and the portable barque-shrine the priests carried in procession; the Ark on its poles is a barque without a boat.
@@ -382,6 +422,8 @@ The Craft's lodge is this tent before it is Solomon's Temple. The lectures give 
 
 **Names (NOG):** Yahweh 22 · Elohim 3
 
+**KJV relevance: High.** 28:2 “for glory and for beauty” (NOG “dignity and honor”: Hod and Tiphareth lost); 28:30 “breastplate of judgment”; 30:9 “strange incense.” The NOG is more exact at 28:36 (the flower-shaped *tzitz*).
+
 Moses' name is absent from this portion, the only one from his birth to his death in which it does not appear; the rabbis hear "blot me, I pray thee, out of thy book" (32:32) fulfilled here, in the week nearest his death-day, 7 Adar. It opens with the lamp fed with "pure oil olive beaten" (27:20), the *ner tamid*, and turns to the vestments made "for glory and for beauty" (28:2): *le-khavod ul-tif'aret*: Tiphareth is in the verse by name, and "glory" is the Order's English for Hod, though the Hebrew word here is *kavod*, not *hod*.
 
 The breastplate of judgment (28:15–30) carries twelve stones in four rows of three, the four elements in three qualities, one stone per tribe; the KJV's names for them (sardius, topaz, carbuncle...) are guesses at unidentified Hebrew words, and Hall's chapter "Stones, Metals and Gems" collects the later attempts to fix stone to sign. Behind it lie the Urim and Thummim (28:30), "lights and perfections," the oracle of the priest; the Talmud says letters on the stones lit up to spell the answer (Yoma 73b), and the pair of them, light and completion, is the yes and no of a binary lot, as the Order's two pillars are. The robe of blue has "a golden bell and a pomegranate" alternating around its hem (28:34) so that "his sound shall be heard" (28:35): the pomegranate, Persephone's fruit, with the rabbis' 613 seeds, and the bell, form and sound, seed and voice. On the brow, "a plate of pure gold... HOLINESS TO THE LORD" (28:36): the word is *tzitz*, a blossom, and NOG's "flower-shaped medallion" is closer than KJV's plate. A gold flower on the forehead, in the place of the uraeus.
@@ -396,6 +438,8 @@ Diodorus (I.48, 75) reports that the chief justice of Egypt wore round his neck 
 *Sat 27 Feb 2027*
 
 **Names (NOG):** Yahweh 55 · Elohim 5 · Yahweh Elohim 2 · Adonay 2 · Ruach Elohim 1 · "Yahweh, Yahweh" 1 · El 1 · El Kanna 1
+
+**KJV relevance: High.** 31:3 “wisdom, understanding, knowledge” (NOG “skilled, resourceful, knowledgeable”: Chokmah, Binah, Daath lost); 30:34 stacte, onycha, galbanum (NOG “gum resin… mollusk shells”); 33:23 “back parts.” The NOG wins at 34:6 and 34:14 (Yahweh Yahweh El, El Kanna).
 
 The half-shekel ransom "that there be no plague among them, when thou numberest them" (30:12): counting is dangerous, a whole must not be told off by heads, and each gives a half so that no one is whole alone. Then two recipes. The anointing oil (30:23–25): myrrh 500, cinnamon 250, calamus 250, cassia 500, in a hin of olive oil, 1500 shekels of spice in the proportion 2:1:1:2, forbidden to any body but the priest's and the vessels. Its descendants are the oil of the Church and the oil of Abramelin. The incense (30:34): "stacte, and onycha, and galbanum; these sweet spices with pure frankincense: of each shall there be a like weight." Galbanum stinks, and the rabbis say it is there for the sinner who must be counted in the congregation (Keritot 6b). Equal weights is the Balance.
 
@@ -414,6 +458,8 @@ The alchemists read 32:20 as proof that Moses was an adept. Gold burnt, ground t
 
 **Names (NOG):** Yahweh 19 · Ruach Elohim 1
 
+**KJV relevance: Medium.** Repeats Terumah in the past tense: 35:31 Bezalel’s triad, 36:35 the vail with cherubims, 37:7–9 mercy seat and cherubims. If you read Terumah in the KJV, skim these.
+
 "Ye shall kindle no fire throughout your habitations upon the sabbath day" (35:3): of all the labours, fire is the one named. Moses assembles the people (*vayakhel*, from which *kahal* and, through the Greek, *ekklesia*) and the offering is "willing" (35:5), *nadiv*, the word for Chesed's generosity; the women "that were wise hearted did spin" (35:25). Bezalel of Judah is paired with Aholiab of Dan (35:34): Leo and Scorpio, the eastern and northern banners of the camp, the two Kerubic tribes, build the sanctuary together, and Hiram who builds the Temple will be of a Danite or Naphtalite mother (1 Kings 7:14; 2 Chr 2:14). The Craft's builder descends from Dan.
 
 Everything from Terumah is repeated in the past tense, "and he made." That is not padding: the pattern given on the mountain was in Briah, the instruction in Yetzirah, and this is the work in Assiah, the same words carried down a world. The only new thing is the laver: "he made the laver of brass, and the foot of it of brass, of the lookingglasses of the women assembling, which assembled at the door of the tabernacle of the congregation" (38:8). NOG: "the bronze mirrors given by the women who served at the entrance." The Egyptian hand-mirror is Hathor's object, a polished bronze disc with a handle in the shape of the goddess, and the women who "assembled," *tzov'ot*, are in Hebrew the women who mustered as a host, *tzava*, the root of *Tzabaoth*. The midrash has Moses refuse the mirrors as instruments of vanity and God insist: with these mirrors the women had raised up the hosts of Israel in Egypt. Melted, the mirrors become the basin in which the priests wash before they approach the altar. A speculum turned into a cup is the exact movement of the Order's Practicus grade, Hod, water and reflection, before the Philosophus's fire; the Cup of the Stolistes and the magic mirror of Dee are one vessel here. What the women saw themselves in, the priest is purified by.
@@ -428,6 +474,8 @@ Anderson's *Constitutions* (1738) draws the Masonic conclusion: in the wildernes
 *Sat 13 Mar 2027*
 
 **Names (NOG):** Yahweh 26 — the number of the Tetragrammaton itself, in the portion that closes the book of the Name.
+
+**KJV relevance: Medium.** 39:30 “HOLINESS TO THE LORD”; 40:21 the vail; 40:34 the cloud (NOG “column of smoke”).
 
 "These are the sums of the tabernacle" (38:21), *pekudei*, the reckonings. Moses gives the accounts: gold twenty-nine talents and 730 shekels; silver a hundred talents and 1,775 shekels, from a half-shekel each for 603,550 men (38:25–26), the census figure of Numbers 1:46 a year in advance; brass seventy talents and 2,400 shekels. Gold, silver and brass are Sun, Moon and Venus, and there is no iron anywhere in the sanctuary, as there will be no iron tool in Solomon's temple (1 Kings 6:7). The hundred sockets of silver on which the boards stand are the foundation counted in tens of tens. The refrain "as the LORD commanded Moses" recurs eighteen times through chapters 39–40, a count the Jerusalem Talmud ties to the eighteen blessings of the daily prayer.
 
@@ -446,6 +494,8 @@ Egyptian temples were also founded by fixed rite and dedicated at the turn of th
 
 **Names (NOG):** Yahweh 57 · Elohim 2
 
+**KJV relevance: Medium.** 2:13 “salt of the covenant” (NOG “salt of Elohim’s promise”); throughout, “atonement” becomes “make peace” and “covenant” becomes “promise.”
+
 The first word is written with a small aleph in every scroll, *vayikra*, "and He called": the call comes from a letter made almost invisible, the Aleph that was withheld from the first word of Genesis, the silent letter of Air and of the Fool. Leviticus was the first book taught to children, on the principle that the pure should begin with the pure.
 
 A sacrifice is a *korban*, from *karov*, near; the word means an approach, not a gift. The burnt offering is the *olah*, "that which ascends," wholly consumed, and its smoke is "a sweet savour unto the LORD" (1:9), a phrase that recurs like a refrain. The offerer "shall put his hand upon the head of the burnt offering" (1:4), *semikhah*, the laying-on that transfers, the gesture Moses will use to make Joshua. The grain offering takes fine flour, oil and frankincense, but "ye shall burn no leaven, nor any honey, in any offering of the LORD made by fire" (2:11), nothing fermented, nothing sweet; and "every oblation of thy meat offering shalt thou season with salt; neither shalt thou suffer the salt of the covenant of thy God to be lacking... with all thine offerings thou shalt offer salt" (2:13). Salt on everything is the fixed principle, the third of the *tria prima*, the body that keeps; the Order's Neophyte is given bread and salt at his first repast for this reason, and the phrase "the salt of the covenant" is the one he is meant to remember. The sin offering is graded by the sinner, priest, congregation, ruler, commoner, and the blood of the priest's bull goes "upon the horns of the altar of sweet incense" (4:7), inside, where a private man's blood never goes.
@@ -459,6 +509,8 @@ The altar is the origin of the magician's table. Four kinds of offering answer t
 
 **Names (NOG):** Yahweh 43 · Elohim 1
 
+**KJV relevance: Low.** 6:13 is identical in substance. Minor: 7:30 “wave offering” becomes “present.”
+
 "The fire shall ever be burning upon the altar; it shall never go out" (6:13). Vesta's hearth, the Zoroastrian *atash bahram* that is never allowed to die, and the athanor of the laboratory, whose whole discipline, as Frater Albertus insists, is a heat that is never interrupted; Hall's chapter on the ever-burning lamps of the ancients belongs to this verse. Yoma 21b adds the rule that governs theurgy: though fire came down from heaven on the altar, it is a commandment to bring fire from a profane source as well. The divine fire is received; it is kept by human work. The first duty of the morning is the ashes: the priest in linen "shall take up the ashes which the fire hath consumed with the burnt offering on the altar, and he shall put them beside the altar" (6:10), then carries them out. Ash is the calx, the residue of the burning, the Salt that remains when Sulphur and Mercury have gone up; the spagyrist's work on a plant ends with white ashes leached in water, which is what the priest carries "without the camp unto a clean place" (6:11).
 
 The vessels learn from the food: "the earthen vessel wherein it is sodden shall be broken: and if it be sodden in a brasen pot, it shall be both scoured, and rinsed in water" (6:28). Clay absorbs holiness and must be destroyed, bronze does not and can be cleaned; the alchemist's choice of vessel follows the same logic. The wave offering and the heave offering (7:30–34) are two movements, *tenufah* and *terumah*, and the Talmud says the priest waves to the four winds and lifts up and down "to Him to whom the six directions belong" (Sukkah 37b): the priestly gesture is the Sefer Yetzirah's cube of space traced in the air, the Qabalistic Cross and the pentagram's quarters in a single motion over the breast of an animal.
@@ -471,6 +523,8 @@ Chapter 8 performs what Tetzaveh prescribed. Moses, the prophet, consecrates Aar
 *Sat 3 Apr 2027*
 
 **Names (NOG):** Yahweh 29 · Elohim 2
+
+**KJV relevance: Medium.** 10:1 “strange fire” (NOG “unauthorized fire”), the phrase the esoteric literature uses for unbalanced force.
 
 The eighth day. After the seven of consecration comes the day that lies beyond the week: circumcision falls on it, the octave repeats the first note an order higher, Hod is 8, and the Hermetic *Corpus* (XIII) places the rebirth in the Ogdoad above the seven planetary spheres. On this day "there came a fire out from before the LORD, and consumed upon the altar the burnt offering and the fat" (9:24), and the people fall on their faces.
 
@@ -487,6 +541,8 @@ Herodotus (II.37, 47) says the Egyptian priests ate no fish and held the pig so 
 
 **Names (NOG):** Yahweh 3
 
+**KJV relevance: Low.** 13:13 survives intact (“it is all turned white: he is clean”).
+
 Only three Names in two chapters; the book turns from the altar to the skin. A woman who bears a son is unclean seven days and then thirty-three, forty in all; for a daughter the numbers double, fourteen and sixty-six, eighty (12:2–5). Forty is Mem, water, the Hanged Man's letter, and the same forty as the flood and Sinai; the doubling for the female is the doubling of the Hehs in the Name. The boy is circumcised on the eighth day (12:3). Her offering is a lamb and a dove, or two doves if she is poor, which is what Mary brings in Luke 2:24. The blood of birth is unclean by the same logic as the blood of the altar is holy: life leaving its source, in either direction, makes a boundary.
 
 *Tzara'at*, the KJV's "leprosy," is not Hansen's disease; it is a condition of surfaces, skin, cloth, plaster. The priest diagnoses "a rising, a scab, or bright spot" (13:2) by depth and by the whiteness of the hair, and quarantines in units of seven days. The rabbis read it as the mark of slander, *metzora* as *motzi shem ra* (Arakhin 15b): Miriam's leprosy follows her words against Moses, Uzziah's his intrusion on the incense. The one who has it "shall dwell alone; without the camp shall his habitation be" (13:46), covering the lip and crying "Unclean." Manetho, quoted by Josephus, and Tacitus after him turned this outward: the Israelites, they said, were lepers expelled from Egypt under a priest of Heliopolis called Osarseph. The Exodus told backward by its enemies is a leper colony walking.
@@ -502,6 +558,8 @@ The garment (13:47–59) may have the plague too, "in the warp, or in the woof,"
 
 **Names (NOG):** Yahweh 15
 
+**KJV relevance: Low.** Style only (14:4 “scarlet” becomes “red yarn”).
+
 The rite for the healed leper is performed outside the camp with "two birds alive and clean, and cedar wood, and scarlet, and hyssop" (14:4), the same four things that will burn with the red heifer (Num 19:6). One bird is killed over "running water" in an earthen vessel; the living bird is dipped in the blood with the cedar, hyssop and scarlet, the man is sprinkled seven times, and "the living bird" is let "loose into the open field" (14:7). One bird dies over living water, the other flies away carrying blood: the two goats of Yom Kippur in feathers, and Noah's dove going out. Cedar is the tallest tree and hyssop the smallest, "from the cedar tree that is in Lebanon even unto the hyssop that springeth out of the wall" (1 Kings 4:33); the scarlet is *tola'at shani*, crimson from a worm, the thread on Zerah's wrist and in Rahab's window. Green, red and the worm that dyes: the Order's Netzach and Geburah bound by the smallest living thing. He shaves all his hair, eyebrows included, and is a newborn; on the eighth day the blood and then the oil go "upon the tip of the right ear... the thumb of his right hand, and... the great toe of his right foot" (14:14, 17), the very points on which Aaron was consecrated, and the rest of the oil "upon the head of him that is to be cleansed" (14:18). The leper is reconsecrated as a priest is consecrated: the man who was outside the camp comes back through the priest's own rite.
 
 A house may have the plague (14:34), and the Talmud holds that no such house ever existed and the law was given for study (Sanhedrin 71a), which is a doctrine in itself: some commandments are pure diagram. *Bayit*, house, is Beth, the Magician's letter, the body the soul inhabits; the stones are pulled out and thrown outside the city, the walls scraped, and if it returns the house is broken down. The midrash finds a mercy in it: the Amorites had hidden gold in their walls, and the plague made Israel take the walls apart.
@@ -514,6 +572,8 @@ Chapter 15 is the flux, male and female, the bed and the chair, the seven clean 
 *Sat 1 May 2027*
 
 **Names (NOG):** Yahweh 28 · Elohim 4
+
+**KJV relevance: Medium.** 16:2, 12 “within the vail before the mercy seat”; 17:11 “the life of the flesh is in the blood… for your souls” (NOG “blood contains life”). The NOG is better at 16:8, 10 (“Azazel,” not “scapegoat”) and 17:7 (“goat idols”).
 
 "After the death of the two sons of Aaron": the Day of Atonement is instituted in the shadow of the strange fire. Aaron may not come "at all times into the holy place within the vail" (16:2), only once a year, in white linen rather than gold, because, the Talmud says, the accuser must not be reminded of the calf (Rosh Hashanah 26a). He carries coals and two handfuls of incense within the veil "that the cloud of the incense may cover the mercy seat... that he die not" (16:13): the vision is survivable only veiled by smoke. That is the Portal's veil made of incense, and the reason the Order's Adeptus Minor works behind a curtain.
 
@@ -530,6 +590,8 @@ The Craft's central legend starts from this day. Masonic tradition holds that th
 
 **Names (NOG):** Yahweh 27 · Elohim 13
 
+**KJV relevance: High.** The technical vocabulary of the forbidden arts: 19:26 “enchantment… observe times,” 19:31 and 20:27 “familiar spirits… wizards” (NOG “evil spells… fortunetellers… psychics or mediums”); 19:27 “corners of thy beard.”
+
 "Ye shall be holy: for I the LORD your God am holy" (19:2). The Platonists' *homoiōsis theō*, likeness to God, is here a commandment, and the chapter that follows is a second Decalogue (the rabbis find all ten words in it) punctuated sixteen times by "I am the LORD." Its ethics are concrete: the corners of the field and the gleanings left for the poor and the stranger (19:9–10), the wages paid by nightfall, "thou shalt not curse the deaf, nor put a stumblingblock before the blind" (19:14), and in the middle, "thou shalt love thy neighbour as thyself" (19:18), which Akiva called the great principle and the Zohar reads with the neighbour as the Shekhinah.
 
 The occult prohibitions are precise and worth learning in Hebrew, since Deuteronomy 18 will repeat them. "Neither shall ye use enchantment, nor observe times" (19:26): *nachash*, omen-reading, the word that is also the serpent, and *anan*, the reading of clouds or, as the rabbis take it, the choosing of hours. Whoever elects a planetary hour is "observing times." "Regard not them that have familiar spirits, neither seek after wizards" (19:31), *ov* and *yidde'oni*, the pit-spirit that speaks from the ground and the "knower"; NOG makes them "psychics or mediums," and 20:27 gives them the death penalty. Between them come the beard and the flesh: "neither shalt thou mar the corners of thy beard" (19:27), "nor print any marks upon you" (19:28). The *Idra Rabba* in Mathers is a treatise on the thirteen conformations of the beard of the Ancient One; a beard is the channel of the supernal influx, and its corners are not to be cut. The gashes forbidden are the mourners' gashes the priests of Baal cut on Carmel.
@@ -544,6 +606,8 @@ The Torah's line between permitted and forbidden knowledge runs through this cha
 *Sat 15 May 2027*
 
 **Names (NOG):** Yahweh 78 · Elohim 19 · Ha-shem 2
+
+**KJV relevance: Medium.** 23:40 the four species, literal in the KJV (“boughs of goodly trees… thick trees, willows”), loose in the NOG; 24:5 “twelve cakes.” The NOG wins at 24:11, 16 (“Ha-shem”).
 
 The priest's body must be whole: "a blind man, or a lame, or he that hath a flat nose, or any thing superfluous" (21:18) may eat the holy food but not offer it. The Greek priest of Zeus had to be *holoklēros*, entire, and Plato's *Laws* asks the same of the officiant; the instrument through which the influx passes may have no gap. The high priest may not mourn even his parents (21:11), like the Nazirite.
 
@@ -560,6 +624,8 @@ Then the blasphemer (24:10–23), son of an Israelite woman and an Egyptian man.
 
 **Names (NOG):** Yahweh 8 · Elohim 8
 
+**KJV relevance: Low.** 25:10 “proclaim liberty” survives; style only.
+
 Eight and eight, in balance, in the portion of the sabbaths. The land keeps a Sabbath every seventh year, *shemittah*, the release; then "seven sabbaths of years" make forty-nine, and "then shalt thou cause the trumpet of the jubile to sound on the tenth day of the seventh month, in the day of atonement" (25:9), and "ye shall hallow the fiftieth year, and proclaim liberty throughout all the land unto all the inhabitants thereof" (25:10). *Yovel* is the ram's horn. In the Zohar the Jubilee is Binah, the fiftieth gate, the Great Sabbath, the Mother to whom all things return, and the Sabbatical year is Malkuth, the seventh; the Omer's fiftieth day and the Jubilee's fiftieth year are the same door. "Ye shall return every man unto his possession, and ye shall return every man unto his family" (25:10) is the Martinist doctrine in agrarian form: the *réintégration des êtres*, every being returned to its first estate, which Pasqually taught as the purpose of the whole creation. Sumerian has a word for freedom, *amargi*, and it means literally "return to the mother": the Jubilee's Binah in a Sumerian etymology, since the *andurarum* edicts of Mesopotamian kings that cancelled debts and freed slaves are its ancestors, as Solon's *seisachtheia* is its Greek cousin.
 
 The kabbalists made a cosmology of it. The *Sefer ha-Temunah* and Nachmanides' school taught that the world runs through seven cosmic *shemittot* of seven thousand years, each under a sephirah, and a great Jubilee of fifty thousand in which all returns to Binah; Guénon's cycles and the Hindu *yugas* are the same idea with other numbers.
@@ -572,6 +638,8 @@ The kabbalists made a cosmology of it. The *Sefer ha-Temunah* and Nachmanides' s
 *Sat 29 May 2027*
 
 **Names (NOG):** Yahweh 20 · Elohim 4
+
+**KJV relevance: Medium.** 26:19 “your heaven as iron, and your earth as brass” (NOG “no rain… hard as cement”: the metals vanish); 26:42 the threefold “remember my covenant” collapsed; 27:32 “passeth under the rod” dropped.
 
 The blessings first: rain in season, the threshing that reaches to the vintage, five chasing a hundred, and "I will walk among you, and will be your God" (26:12), the walking of Eden restored; "I have broken the bands of your yoke, and made you go upright" (26:13), *komemiyut*, the erect stature of Adam before the fall, which the rabbis measured in hundreds of cubits.
 
@@ -590,6 +658,8 @@ Chapter 27 is the tariff of vows, *erkin*, the valuation of persons: a man from 
 
 **Names (NOG):** Yahweh 24
 
+**KJV relevance: Low.** 2:2 “standard… ensign” becomes “flag”; style otherwise.
+
 *Bamidbar*, "in the wilderness": *midbar* shares its root with *davar*, word, and the desert is where the Word is spoken, to the Essenes at Qumran, the monks of Scetis, Hosea's bride whom God leads into the wilderness to speak to her heart. The census gives 603,550 (1:46), the number the silver of Pekudei already knew; the men are counted "by their polls," *le-gulgelotam*, by skulls, and the Skull, *Gulgalta*, is the head of the Ancient One in the *Idra*. The Levites are not counted with them but camp around the Tabernacle "that there be no wrath" (1:53), a living buffer between the Presence and the people.
 
 Chapter 2 is the mandala. Four standards, three tribes each: east Judah with Issachar and Zebulun; south Reuben with Simeon and Gad; west Ephraim with Manasseh and Benjamin; north Dan with Asher and Naphtali; the Tabernacle in the centre with the Levite clans on its four sides. Twelve signs in four triplicities around an axis. The rabbis and Ibn Ezra (on 2:2) give the four banners their emblems: Judah's lion, Reuben's man, Ephraim's ox, Dan's eagle, which are Ezekiel's four living creatures, the Kerubim, the four fixed signs Leo, Aquarius, Taurus, Scorpio, the corners of the tarot's Wheel and World and the four quarters of the Order's Watchtowers. Note the difference from the Order's own quarters: the camp puts the lion, Fire, in the east, where the Order puts Air; Israel faces the rising sun with Leo, the Golden Dawn with the dawn wind. Two words in 2:2, *degel* and *ot*, standard and sign (NOG collapses them into "flag"), and the kabbalists make each *degel* a permutation of the Tetragrammaton, the twelve permutations of YHVH that the Sefer Yetzirah and the Order both assign to the twelve signs. Twelve tribes under four elemental heads is the cleanest match between the Torah's structure and the Order's zodiac.
@@ -606,6 +676,8 @@ The Craft has kept these banners. The arms of the United Grand Lodge of England 
 *Sat 19 Jun 2027*
 
 **Names (NOG):** Yahweh 38 · Elohim 1
+
+**KJV relevance: High.** 6:24–26 the priestly blessing: the KJV keeps the jussive (“The LORD bless thee… make his face shine”), the NOG makes it a forecast (“Yahweh will… smile on you”); 6:27 “put my name upon” (“use my name”); 7:89 mercy seat and cherubims.
 
 The longest portion, 176 verses, the length of Psalm 119 and of the tractate Bava Batra in folios. *Nasso*, "lift up the head," is the census idiom; three impurities, leprosy, flux and corpse, are sent out of three camps (5:1–4), the Shekhinah's, the Levites', Israel's, three degrees of distance.
 
@@ -626,6 +698,8 @@ Drinking the writing is Egyptian practice. In the Demotic tale of Setne Khamwas,
 
 **Names (NOG):** Yahweh 66 · Ruach 5 · Elohim 3 · El 1
 
+**KJV relevance: Medium.** 11:25 opposite meanings (KJV “did not cease,” NOG “never prophesied again”; the Hebrew allows both); 11:7 “bdellium” (“resin”), the Eden link; 12:8 “not in dark speeches… the similitude.”
+
 "When thou lightest the lamps, the seven lamps shall give light over against the candlestick" (8:2): *beha'alotcha* is literally "when thou causest to ascend," and the six outer lamps are turned toward the central shaft, six planets facing the Sun, the hexagram's points toward Tiphareth. The Levites are sprinkled, shaved and "offered... for an offering" (8:11), a whole tribe waved before the LORD as the priest waves a breast; they serve from twenty-five here, from thirty in chapter 4, the five years' difference being their apprenticeship. The second Passover a month later (9:10–11) is a second chance for the impure and the distant; the cloud lifts and rests and the camp moves with it (9:15–23); two silver trumpets "of a whole piece" (10:2) call the assembly and move the camps, silver for the Moon where the shofar is the ram's.
 
 Two verses stand apart in every scroll: "Rise up, LORD, and let thine enemies be scattered" and its pair (10:35–36), bracketed by two inverted letters Nun. The Talmud says they constitute a book of their own, so that the Torah has seven books (Shabbat 115b–116a), the seven pillars of Wisdom's house. Nun is Scorpio, Death; the letter turned backward around the Ark's rising is a hidden door marked in the text. The Ark going out before the camp on its poles is the barque of Amun carried out of Karnak by its priests at the Opet festival, and "Rise up" is the raising of the *djed*.
@@ -643,6 +717,8 @@ Two trumpets like these lay in Tutankhamun's tomb, one of silver and one of copp
 
 **Names (NOG):** Yahweh 49 · Elohim 4 · Adonay 1 · "Yahweh, Yahweh" 1
 
+**KJV relevance: Low.** The NOG is better at 13:33 (“Nephilim”). 15:38 “ribband of blue” and “violet threads” are equivalent.
+
 Twelve spies, one per tribe, a zodiac sent to look at the Bride. Moses renames one of them: "Moses called Oshea the son of Nun Jehoshua" (13:16), adding a Yod, the Yod taken from Sarai, with the prayer "may Yah save you from the counsel of the spies" (Sotah 34b). Forty days; a cluster of Eshcol so large that "they bare it between two upon a staff" (13:23), one fruit carried by two men, Tiphareth's grape between the pillars, and the emblem of the Land to this day. Then the report: "we saw the giants, the sons of Anak, which come of the giants; and we were in our own sight as grasshoppers" (13:33), NOG "Nephilim." The Flood's giants are still standing in Hebron. The failure is of self-sight before it is of courage: they see themselves small and so they are. The people weep that night, and the Talmud fixes the date, the ninth of Av: "you wept for nothing; I will give you a weeping for generations" (Ta'anit 29a). "After the number of the days in which ye searched the land, even forty days, each day for a year" (14:34); the Thirteen Attributes are recited to God against his own sentence (14:18); "these ten times" (14:22) have tested him. Those who then climb the mountain without the Ark are cut down at Hormah (14:40–45): the forced ascent, the grade taken before it is given.
 
 Chapter 15 quietly completes the altar: with every animal a libation of wine (15:5–10), Water added to Fire; the first of the dough set apart (15:20), the domestic priesthood of the loaf; and "the soul that doeth ought presumptuously... the same reproacheth the LORD; and that soul shall be cut off" (15:30), *be-yad ramah*, with a high hand, the sin of intention against the sin of error. The man gathering sticks on the Sabbath is stoned (15:32–36); the Talmud names him Zelophehad (Shabbat 96b), whose daughters will make law in Pinchas.
@@ -655,6 +731,8 @@ The fringes. "A ribband of blue" on the corners of the garment (15:38), *petil t
 *Sat 10 Jul 2027*
 
 **Names (NOG):** Yahweh 49 · Elohim 2 · El 1
+
+**KJV relevance: Low.** 17:8 survives (budded, blossoms, almonds); style only.
 
 "Now Korah... took": the verb has no object, and the Zohar says he took himself, out of the whole. A Kohathite who carried the Ark, with Dathan and Abiram of Reuben, the firstborn's grievance, and On son of Peleth, whom his wife saved by getting him drunk (Sanhedrin 109b). "All the congregation are holy, every one of them" (16:3): true as a promise (Kedoshim's "ye shall be holy") and false as a claim, the difference between a grade earned and a grade asserted. The midrash gives Korah a garment entirely of tekhelet, with which he mocked the single blue thread: the man who wears the whole Throne on his back instead of the one cord that points to it. Moses' test is incense: "Take you censers, Korah, and all his company" (16:6), the ordeal that killed Nadab and Abihu, now offered to two hundred and fifty. "The earth opened her mouth, and swallowed them up" (16:32), alive into Sheol, as the earth opened at Thebes and took the seer Amphiaraus with his chariot (Pindar, *Nem.* 9). But "the children of Korah died not" (26:11): the Talmud says a place was set apart for them in the pit where they sang (Sanhedrin 110a), and the Psalms "for the sons of Korah" are the songs of a rebellion redeemed halfway down. The two hundred and fifty censers of the false fire are beaten into "broad plates for a covering of the altar... they are hallowed" (16:38): the instruments of the wrong operation become the skin of the right one, the shells reintegrated as a covering.
 
@@ -670,6 +748,8 @@ The Royal Arch follows Hebrews 9:4 and puts three things in the recovered Ark: t
 *Sat 17 Jul 2027*
 
 **Names (NOG):** Yahweh 56 · Elohim 10 · El 8 · Shadday 2 · Ruach Elohim 1 · Elyon 1
+
+**KJV relevance: High.** 21:6–9 “fiery serpents… serpent of brass” (NOG “poisonous snakes… make a snake”); 23:23 “no enchantment… no divination”; Balaam’s oracles (24:3–9, 17) read better in the KJV; 19:9 “water of separation.” The NOG wins for the old names (El, Shadday, Elyon).
 
 Eight *El*s, two *Shadday*s and an *Elyon*, nearly all in the mouth of Balaam: the Aramean seer speaks of Israel's God in the old high names of the Canaanite pantheon, and NOG lets you see it.
 
@@ -690,6 +770,8 @@ The Scottish Rite's twenty-fifth degree is the Knight of the Brazen Serpent, set
 
 **Names (NOG):** Yahweh 40 · Elohim 2 · Ruach 1
 
+**KJV relevance: Low.** Only 27:20: “some of thine honour” (*hod*) becomes “authority.”
+
 "I give unto him my covenant of peace" (25:12). In every scroll the vav of *shalom* here is written broken, *vav ketia* (Kiddushin 66b): the Torah's orthography comments on its own text, and a peace won by a spear is a cut letter. Vav is the nail, the Hierophant, the line that joins. Phinehas receives "the covenant of an everlasting priesthood," and the tradition makes him Elijah, the zealot who does not die (Pirke de-Rabbi Eliezer 47); the Zohar and Luria go further and have the souls of Nadab and Abihu, the strange fire, enter Phinehas at the moment of his zeal, so that the misplaced fire is reborn as the right one.
 
 The second census (26) counts 601,730, and "the children of Korah died not" (26:11). Then five women, Mahlah, Noah, Hoglah, Milcah and Tirzah, stand before Moses and win the right of daughters to inherit (27:1–11), the first case in the Torah brought by women and decided by God; the Talmud calls them wise, learned and righteous (Bava Batra 119b). Joshua is chosen, "a man in whom is the spirit" (27:18), and ordained: Moses is told to lay "thine hand" (27:18) and lays "his hands" (27:23), both, generously, "like one who pours from a full vessel." This is *semikhah*, the ordination the rabbis traced hand to hand back to this day, and the Order's own claim to a chain of transmission is a claim of this kind. "Thou shalt put some of thine honour upon him" (27:20): *hod*, splendour, some of it; the elders said the face of Moses was like the sun and the face of Joshua like the moon (Bava Batra 75a). The transmission steps down a sephirah, Tiphareth to Yesod.
@@ -702,6 +784,8 @@ Chapters 28–29 are the year in animals. The *tamid*, two lambs, "the one lamb.
 *Sat 31 Jul 2027*
 
 **Names (NOG):** Yahweh 63
+
+**KJV relevance: Medium.** 31:22–23 “every thing that may abide the fire… water of separation” (NOG “ritual water”), the alchemical passage; 33:2 “goings out… journeys.”
 
 Vows first: "If a man vow a vow unto the LORD, or swear an oath to bind his soul with a bond; he shall not break his word, he shall do according to all that proceedeth out of his mouth" (30:2). "Break" is *yachel*, profane: a spoken word is a made thing, and to unsay it is a desecration. The Sefer Yetzirah's world is built of letters, and a vow adds to it. Silence on the day of hearing is consent (30:4–8), the passive assent that binds; and the Order's Neophyte obligation, "I do this day spiritually bind myself," is an Israelite *neder* with a penalty clause. The war on Midian follows, and "Balaam also the son of Beor they slew with the sword" (31:8): the seer dies by the sword he saw in the angel's hand. Targum Pseudo-Jonathan has him flying by magic until Phinehas shows him the plate with the Name and brings him down, a contest of names in the air.
 
@@ -720,6 +804,8 @@ The borders of the Land are drawn (34); then six cities of refuge, to which "ye 
 
 **Names (NOG):** Yahweh 46 · Elohim 24 · Yahweh Elohim 2
 
+**KJV relevance: Low.** The NOG is better: “Rephaim” where the KJV has “giants” (2:11, 20; 3:11).
+
 "These be the words." The fifth book speaks in Moses' own voice, "I," where the others say "the LORD spake"; it is *Mishneh Torah*, the repetition, and the Zohar makes it Malkuth, the sephirah that has nothing of its own and gives back what it received, the Bride reciting. It is spoken "beyond Jordan" (1:1), on the side Moses will never leave, in the fortieth year, the eleventh month, the first day (1:3), which by the tradition of his death on 7 Adar gives him thirty-seven days to say it. "There are eleven days' journey from Horeb by the way of mount Seir unto Kadeshbarnea" (1:2). Eleven days took thirty-eight years: the shortest road is not the one that can be walked, and eleven is the number the kabbalists give the shells, the one too many.
 
 The judges are retold, "I am not able to bear you myself alone" (1:9), with the rule "ye shall hear the small as well as the great; ye shall not be afraid of the face of man; for the judgment is God's" (1:17). The spies are retold with the blame moved. The Amorites "chased you, as bees do" (1:44). Then the parentheses that the KJV prints in brackets and that hold the book's hidden history: the Emim, the Anakim, the Horim, the Zamzummim (2:10–12, 20–23), the Rephaim under their local names among Moab, Ammon and Edom, giants that "dwelt therein in old time," a race distributed among the nations and dispossessed one by one. *Rephaim* is also the word for the shades of the dead in Isaiah and the Psalms and the *rapi'uma*, the deified royal ancestors of Ugarit: the giants have become ghosts. Og of Bashan is the last: "his bedstead was a bedstead of iron... nine cubits was the length thereof, and four cubits the breadth of it" (3:11), thirteen feet of iron in Rabbah. The Talmud has him survive the Flood by clinging to the ark (Zevachim 113b); Hall's Atlantean chapter would call him a survivor of the former humanity; the dolmens of the Golan and the great stone rings of Rujm el-Hiri stand in his kingdom. Hermon, "which the Sidonians call Sirion; and the Amorites call it Shenir" (3:9), three names in three tongues for the mountain on which, in 1 Enoch 6, the Watchers swore their oath before descending. The giants' bed and the Watchers' mountain sit in the same three verses.
@@ -732,6 +818,8 @@ The portion is read on the Sabbath of Vision, from Isaiah's opening word *chazon
 *Sat 14 Aug 2027*
 
 **Names (NOG):** Yahweh 85 · Elohim 55 · El Kanna 3 · Yahweh Elohim 2 · Adonay Yahweh 1 · Esh Oklah 1 · Elohim Chay 1 · El 1
+
+**KJV relevance: Medium.** 6:4 “one LORD” (NOG “the only God”: the *echad* the gematria needs); 6:8 “frontlets between thine eyes” (“headbands”); 4:12 “no similitude”; 4:19 the host of heaven “divided unto all nations.” The NOG wins at 4:24 (Esh Oklah, El Kanna).
 
 The NOG's richest week: *Esh Oklah*, "consuming fire," and *El Kanna* stand as two Names in 4:24 where the KJV has "a consuming fire, even a jealous God," and *Elohim Chay*, the living God, in 5:26.
 
@@ -750,6 +838,8 @@ The Egyptian text that belongs beside the Shema is Akhenaten's Great Hymn to the
 
 **Names (NOG):** Yahweh 91 · Elohim 44 · El 2 · Esh Oklah 1 · Adonay Yahweh 1 · Adonay 1
 
+**KJV relevance: Medium.** 10:17 “God of gods, and Lord of lords” (NOG flattens it); 11:10 “wateredst it with thy foot” (dropped).
+
 Ninety-one Yahwehs: 91 is YHVH (26) added to ADNI (65), the two names the kabbalists interlace letter by letter into one, and the portion in which *Adonay Yahweh* is printed side by side totals to their sum. *Eikev* is "because" and also "heel," Jacob's word; Rashi reads it as the light commandments a man treads under his heel.
 
 "Man doth not live by bread only, but by every word that proceedeth out of the mouth of the LORD" (8:3), the manna's lesson, quoted by Christ in the desert; Philo had already made the manna the Logos. "Thy raiment waxed not old upon thee, neither did thy foot swell, these forty years" (8:4): the incorruptible garment, the *levush* that grows with the soul. The seven species, "wheat, and barley, and vines, and fig trees, and pomegranates; a land of oil olive, and honey" (8:8), are the seven lower sephiroth for the kabbalists, and the Talmud's Rabbi Yehuda holds that the Tree of Knowledge was wheat (Berakhot 40a): knowledge is bread. "A land whose stones are iron, and out of whose hills thou mayest dig brass" (8:9), Mars and Venus in the ground, the two metals of the leper's garment. "My power and the might of mine hand hath gotten me this wealth" (8:17) is the adept's sin named. Moses fasted three times forty days (9:9, 18, 25), a hundred and twenty days for a hundred and twenty years, and the broken tablets lie in the Ark beside the whole ones (Berakhot 8b): the shattered vessels kept with the repaired, Luria's drama in a box. "Levi hath no part nor inheritance with his brethren; the LORD is his inheritance" (10:9).
@@ -765,6 +855,8 @@ Then the two waters. Egypt, "where thou sowedst thy seed, and wateredst it with 
 
 **Names (NOG):** Yahweh 83 · Elohim 69 · Yahweh Elohim 1
 
+**KJV relevance: Low.** Style only; 13:1–5 reads the same in both.
+
 "Behold, I set before you this day a blessing and a curse" (11:26): *re'eh*, see, in the singular, to a whole people. The blessing is put on Mount Gerizim and the curse on Mount Ebal (11:29), two mountains with Shechem in the cleft between them, the green one and the bare one, Jachin and Boaz in landscape, and the Samaritans still hold Gerizim as the holy mountain and make it their tenth commandment. Between two mountains the Neophyte stands between two pillars; Heracles at the crossroads and the Pythagorean Y are the Greek forms of "see, I set before you."
 
 Chapter 12 centralizes the cult. "The place which the LORD your God shall choose... to put his name there" (12:5): the Name is placed in a place, and the rabbis call God himself *ha-Makom*, the Place, the *chōra* in which the world stands. The high places "upon the high mountains, and upon the hills, and under every green tree" (12:2), the groves and the pillars, are to be destroyed: Jacob's own anointed stone is now a Canaanite crime, and the patriarchal shrine becomes the forbidden thing, which is what centralization always does to the older sanctities. "Ye shall not do... every man whatsoever is right in his own eyes" (12:8). Blood at profane slaughter is not for the altar and not for anyone: "ye shall pour it upon the earth as water" (12:16). Odysseus pours blood into a trench and the shades crowd to drink (*Odyssey* XI); Deuteronomy pours it out as if it were water precisely so that nothing comes. And 12:30 forbids the question itself: "How did these nations serve their gods? even so will I do likewise." The ban on comparative religion is in the text, and every reader of these pages is standing on the wrong side of it.
@@ -779,6 +871,8 @@ The three festivals close it: Passover "in the month of Abib" (16:1), the green 
 *Sat 4 Sep 2027*
 
 **Names (NOG):** Yahweh 53 · Elohim 38
+
+**KJV relevance: High.** 18:10–11 the list of forbidden arts, term by term; 18:13 “be perfect” (*tamim*, NOG “integrity”); 17:11 “to the right hand, nor to the left,” omitted by the NOG; 20:19 “the tree of the field is man’s life,” which the NOG reverses (“are not people”).
 
 "Judges and officers shalt thou make thee in all thy gates" (16:18): the Hasidic reading puts the gates in the body, the seven openings of the head. "That which is altogether just shalt thou follow" (16:20) is in Hebrew *tzedek tzedek tirdof*, justice, justice, pursue: the word doubled, two pans of a scale, Lamed, Libra, the Justice card; and *Tzedek* is the Hebrew name of Jupiter, the planet of judges. No grove "near unto the altar" (16:21) and no pillar, "which the LORD thy God hateth" (16:22). The high court's sentence binds "to the right hand, nor to the left" (17:11), the Middle Pillar of the law, and the Sifrei adds "even if they tell you right is left." The king may not "multiply horses... wives... silver and gold" (17:16–17), Solomon's three, and "he shall write him a copy of this law in a book" (17:18) with his own hand, two copies (Sanhedrin 21b): the philosopher-king as scribe.
 
@@ -797,6 +891,8 @@ Freemasonry takes one of its governing words from 19:14. The "Ancient Landmarks"
 
 **Names (NOG):** Yahweh 29 · Elohim 22
 
+**KJV relevance: Low.** Only 21:23, where the KJV “hanged… upon the tree” (the Hanged Man) becomes “hung on a pole.”
+
 Seventy-four commandments by the *Sefer ha-Chinukh*'s count, the most of any portion. "When thou goest forth to war against thine enemies" (21:10): the Hasidim read the war inward, and the beautiful captive who must shave her head and mourn a month before she may be taken is desire made unbeautiful before it is admitted. The rebellious son "never was and never will be" (Sanhedrin 71a); the law exists to be studied, like the leprous house. Then the hanged man: "his body shall not remain all night upon the tree... for he that is hanged is accursed of God" (21:23), NOG "hung on a pole is cursed by Elohim." Rashi: the hanged man is an affront to the King, since man is made in his image. Paul read it of the cross (Gal 3:13); Odin hung nine nights on the windy tree; and the Order's Hanged Man is Mem, Water, the reversed one, suspended from the wood. The tarot's twelfth key, the crucified god and the Deuteronomic curse are one image.
 
 "The woman shall not wear that which pertaineth unto a man, neither shall a man put on a woman's garment" (22:5): the emblems of the sexes kept apart, as the kinds are, though the *Rebis* of the alchemists is exactly their union, another thing reserved. The mother bird: "thou shalt not take the dam with the young... that it may be well with thee, and that thou mayest prolong thy days" (22:6–7), the same reward as honouring parents, the two "long life" commandments; the Talmud tells of a boy who climbed at his father's bidding to send away the mother and fell, and Elisha ben Abuyah lost his faith at the sight (Kiddushin 39b; Chullin 142a). The Zohar makes the bird the Shekhinah and names the Messiah's dwelling in the upper Garden "the Bird's Nest" (II 8a) after this verse. The parapet, the mixed seeds, the ox and ass, wool and linen, and "fringes upon the four quarters of thy vesture" (22:12) follow. The camp is kept clean with a spade "upon thy weapon" (23:13), because God walks in it; Josephus (*War* 2.147–149) describes the Essenes keeping this law with a hatchet and a cloak. "Thou shalt not deliver unto his master the servant which is escaped" (23:15) reverses Hammurabi's law and every fugitive-slave statute since. No hire of a harlot and no "price of a dog" (23:18), the male temple prostitute, into the house of the LORD.
@@ -814,6 +910,8 @@ The loosed shoe is in the first degree of the Craft. The candidate enters "slips
 
 **Names (NOG):** Yahweh 73 · Elohim 34 · Yahweh Elohim 2
 
+**KJV relevance: Low.** 29:4 “an heart to perceive” (NOG “a mind that understands”); otherwise style.
+
 The first-fruits are brought in a basket, and the bringer recites: "A Syrian ready to perish was my father" (26:5). The Hebrew *arami oved avi* means either "my father was a wandering Aramean," Jacob, or, as the Haggadah reads it, "an Aramean sought to destroy my father," Laban; the ambiguity is grammatical and old. This passage is the core of the Seder, expounded phrase by phrase; "with a mighty hand, and with an outstretched arm, and with great terribleness, and with signs, and with wonders" (26:8) yields, two at a time, the ten plagues. The Mishnah describes the procession, the ox with gilded horns and an olive crown, the flute playing before them (Bikkurim 3:3). The tithe-confession denies three things: "I have not eaten thereof in my mourning, neither have I taken away ought thereof for any unclean use, nor given ought thereof for the dead" (26:14). Food for the dead, the funerary meal, the necromancer's offering. Then the one upward look in the Torah: "Look down from thy holy habitation" (26:15). "The LORD hath avouched thee this day to be his peculiar people" (26:18): *am segulah*, and *segulah* is the word for an amulet, a remedy that works by hidden property. Israel is the world's *segulah*.
 
 The stones on Ebal (27:1–8): plastered, and "thou shalt write upon the stones all the words of this law very plainly" (27:8), which the Talmud makes seventy languages (Sotah 32a), the Torah published to the nations on the mountain of the curse and hidden under plaster. The altar there is "of whole stones" (27:6), no iron on them. Six tribes on Gerizim, the sons of the wives, six on Ebal (27:12–13), and the Levites in the valley between, turning to each mountain (Sotah 32a): two pillars with the priests in the middle. Twelve curses, one per tribe, and the first is on the secret idol, "the work of the hands of the craftsman... in a secret place" (27:15): the hidden image is cursed before the public one. Each is answered "Amen," 91, the number of YHVH and ADNI together, the interlaced name the Order writes as Yeheshuah's ground; the fancied link of *Amen* with Amun is philologically false, and the number is truer than the pun. "Cursed be he that confirmeth not all the words of this law" (27:26) is Paul's text in Galatians.
@@ -828,6 +926,8 @@ Then the verse for readers: "Ye have seen all that the LORD did before your eyes
 *Sat 25 Sep 2027, the Sabbath before Rosh Hashanah (2 Oct)*
 
 **Names (NOG):** Yahweh 54 · Elohim 28 · Yahweh Elohim 1
+
+**KJV relevance: Low.** 29:29 and 30:11–14 survive; only 31:18 “hide my face” (*hester panim*) becomes “turn away.”
 
 Fifty-four Yahwehs, the number of portions; twenty-eight Elohims, *koach*, power, the letters of Genesis 1:1.
 
@@ -846,6 +946,8 @@ The Royal Arch turns 31:26 into its discovery. The scroll laid by the side of th
 
 **Names (NOG):** Yahweh 10 · Elohim 4 · El 2 · Ab 1 · Elyon 1
 
+**KJV relevance: Medium.** Poetry, where wording is the content: 32:2 “distil as the dew”; 32:4 “the Rock”; 32:10 “apple of his eye” (dropped); 32:39 “I, even I, am he” (NOG “I am the only Elohim”). The NOG wins at 32:6, 8 (Ab, Elyon).
+
 Ten Yahwehs exactly, and the only place NOG prints *Ab*, Father, as a Name (32:6). The Song is written in the scroll in two straight columns, where the Song of the Sea was laid in bricks (Shabbat 103b); two towers of text.
 
 "Give ear, O ye heavens, and I will speak; and hear, O earth" (32:1), the two witnesses summoned in Nitzavim. "My doctrine shall drop as the rain, my speech shall distil as the dew" (32:2): *tizzal ka-tal*, and the alchemist's distillation is named by the KJV in the Torah's own metaphor for its speech; the "small rain" of the same verse is *se'irim*, the very consonants of the goat-demons of Leviticus 17:7, a hairy drizzle. "He is the Rock, his work is perfect" (32:4), *ha-Tzur* (*tzur* is 296), the rock Mithras is born from and strikes for water; "Of the Rock that begat thee thou art unmindful" (32:18) is *petra genetrix* in Hebrew. Then 32:8–9: "When the most High divided to the nations their inheritance... he set the bounds of the people according to the number of the children of Israel. For the LORD's portion is his people." The Masoretic text, KJV and NOG read "children of Israel"; the Septuagint reads "angels of God," and the Qumran scroll 4QDeut^j reads "sons of God." Seventy nations allotted to seventy divine beings, and Israel kept as YHVH's own portion: this is the source of the seventy princes of the Zohar, Daniel's "prince of Persia," the national angels of Origen and of the Order's Enochian tablets, and behind it stand the seventy sons of El at Ugarit. NOG prints *Elyon* here as a Name; read the verse in both books with the variant in mind, because the whole esoteric angelology of the nations hangs on which word the Masoretes replaced.
@@ -862,6 +964,8 @@ Zohar Ha'azinu holds the *Idra Zuta*, the third text in Mathers, in which Rabbi 
 *Simchat Torah, Sun 24 Oct 2027*
 
 **Names (NOG):** Yahweh 20 · Elohim 3 · Ruach 1
+
+**KJV relevance: Medium.** 33:2 “a fiery law” (NOG “a raging fire”), the black fire on white fire; 33:13 “the deep that coucheth beneath”; 33:17 “unicorns.”
 
 Moses blesses the tribes as Jacob did, and the two zodiacs should be read together: Jacob's animals against Moses' gifts, and Simeon missing from Moses' list, the Pisces tribe dissolved into Judah, so that Joseph's two sons make the twelve. "The LORD came from Sinai, and rose up from Seir unto them; he shined forth from mount Paran, and he came with ten thousands of saints: from his right hand went a fiery law for them" (33:2). Three mountains: Sinai, Seir of Edom, Paran of Ishmael, and the Sifrei (343) says the Torah was offered to Esau and Ishmael there before Israel took it. *Esh dat*, "a fiery law," NOG "a raging fire" with a footnote that the Hebrew is uncertain, is the phrase behind the Torah of black fire written on white fire (Yerushalmi Shekalim 6:1), the primordial Torah before parchment. It comes from the right hand, Chesed, though it is fire, Geburah. "Moses commanded us a law" (33:4): *Torah* is 611, and with the two words heard directly at Sinai makes 613 (Makkot 23b–24a). "He was king in Jeshurun" (33:5).
 
